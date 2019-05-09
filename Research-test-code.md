@@ -1,5 +1,5 @@
 # Read adc from arduino test
-`const int analogInPin = A0;  // Analog input pin that the potentiometer is attached to
+``` const int analogInPin = A0;  // Analog input pin that the potentiometer is attached to
 int sensorValue = 0;        // value read from the pot
 
 void setup() {
@@ -9,10 +9,12 @@ void setup() {
 
 void loop() {
   Serial.println(analogRead(analogInPin));
-}`
+} 
+```
 
 output
-`-
+```
+-
 0
 2
 418
@@ -56,9 +58,10 @@ output
 0
 12
 418
-`
+```
 # Read measure adc freqency from arduino due
-`// These constants won't change. They're used to give names to the pins used:
+```
+// These constants won't change. They're used to give names to the pins used:
 const int analogInPin = A0;  // Analog input pin that the potentiometer is attached to
 
 int sensorValue = 0;        // value read from the pot
@@ -85,6 +88,9 @@ void loop() {
     Serial.println(counter);
     Serial.println("-");
   }
-}`
+}
+```
 output
+```
 11795
+```
