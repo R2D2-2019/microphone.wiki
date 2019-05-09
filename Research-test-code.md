@@ -76,6 +76,8 @@ void setup() {
 void loop() {
   unsigned long old_time;
   unsigned long new_time;
+  analogWrite(DAC0, 1500); ///by adding half of the resolution by the DAC
+                           ///The wave will also get the bottom half
 
   for (int resolution = 0; resolution <= 12; resolution++) {
     new_time = millis();
